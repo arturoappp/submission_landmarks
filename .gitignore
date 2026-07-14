@@ -1,0 +1,25 @@
+# Dataset (too large for git)
+landmark_images/
+
+# Virtual environment
+.venv/
+
+# IDE
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# PyTorch checkpoints (large binary files)
+checkpoints/
+
+# Cached normalization
+mean_and_std.pt
+
+# pytest
+.pytest_cache/
